@@ -1,6 +1,9 @@
 import Fastify, { FastifyServerOptions } from 'fastify';
 
 export function buildApp(options: FastifyServerOptions = {}) {
+  // intentional CI failure demo: TypeScript type error
+  const broken: number = 'not-a-number';
+
   const app = Fastify({
     logger: options.logger ?? true,
     ...options
